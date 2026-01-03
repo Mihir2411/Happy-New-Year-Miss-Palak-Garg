@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  text-align: center;
+}
+
+.center {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hidden {
+  display: none;
+}
+
+#pdfCanvas {
+  width: 100%;
+  height: auto;
+}
+
+.hint {
+  margin-top: 15px;
+  color: #777;
+  font-size: 14px;
+}
+.teddy {
+  width: 150px;
+  margin-bottom: 15px;
+}
+
+.sparkle {
+  position: fixed;
+  font-size: 20px;
+  animation: fadeUp 1.2s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  0% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-40px); }
+}

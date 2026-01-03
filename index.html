@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="start" class="center">
+  <img src="teddy.gif" class="teddy" alt="Teddy">
+  <h1 id="typing"></h1>
+  <p class="hint">Tap or press Enter</p>
+</div>
+
+<div id="viewer" class="hidden">
+  <canvas id="pdfCanvas"></canvas>
+</div>
+
+<div id="end" class="center hidden">
+  <img src="teddy.gif" class="teddy" alt="Teddy">
+  <h1>I hope you liked it ❤️</h1>
+</div>
+
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
